@@ -1,0 +1,53 @@
+{
+    "name": "@xenoliss/solana-loader-v3-client",
+    "version": "1.0.0",
+    "description": "TypeScript SDK for Solana Loader V3 program",
+    "sideEffects": false,
+    "main": "./dist/index.js",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.js"
+        }
+    },
+    "files": [
+        "./dist",
+        "README.md"
+    ],
+    "scripts": {
+        "build": "bun run clean && bun run tsc",
+        "clean": "rm -rf dist",
+        "prepublishOnly": "bun run build"
+    },
+    "publishConfig": {
+        "access": "public",
+        "registry": "https://registry.npmjs.org"
+    },
+    "keywords": [
+        "solana",
+        "solana-loader-v3",
+        "typescript",
+        "sdk"
+    ],
+    "author": "Xenoliss",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/xenoliss/solana-loader-v3-client.git"
+    },
+    "bugs": {
+        "url": "https://github.com/xenoliss/solana-loader-v3-client/issues"
+    },
+    "homepage": "https://github.com/xenoliss/solana-loader-v3-client#readme",
+    "devDependencies": {
+        "@types/bun": "latest",
+        "typescript": "^5.9.2"
+    },
+    "peerDependencies": {
+        "@solana/kit": "3.0.3"
+    }
+}
